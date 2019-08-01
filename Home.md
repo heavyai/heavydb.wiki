@@ -10,13 +10,13 @@ OmniSciDB is an open-source, GPU-accelerated database that is the foundation of 
 
 ## Brief Explanation of Architecture:
 
-* [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
+* [OmniSciDB](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
 * [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering. This Open source project does not require a license, and does not include Rendering. 
 * [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization. This Open source project does not require a license, and does not include OmniSci Immerse.
 
 For a complete and detailed overview, please visit the [OmniSci website.](https://www.omnisci.com/docs/latest/1_overview.html)
 
-Additional information about the technical architecture can be found by visiting the [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture) page.
+Additional information about the technical architecture can be found by visiting the [Architecture](https://github.com/omnisci/omniscidb/wiki/Architecture) page.
 
 # Quickstart
 
