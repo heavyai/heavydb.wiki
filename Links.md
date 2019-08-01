@@ -1,6 +1,0 @@
-- [Documentation](https://www.mapd.com/docs/)
-- [Release Notes](https://www.mapd.com/docs/latest/release-notes/platform/)
-- [Community Forum](https://community.mapd.com)
-- [MapD Homepage](https://www.mapd.com)
-- [MapD Blog](https://www.mapd.com/blog/)
-- [MapD Downloads](https://www.mapd.com/platform/downloads/)
