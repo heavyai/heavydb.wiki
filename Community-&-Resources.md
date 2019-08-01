@@ -1,7 +1,7 @@
 ![OmniSci Community](https://higherlogicdownload.s3.amazonaws.com/OMNISCI/e0becb6e-0191-475a-a21a-16083f6bfd06/UploadedImages/theme/omnilogo1b.png)
 
 # Welcome to the OmniSci Community!
-| [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/omnisci/omniscidb/wiki/Contributing) | [Partners](https://github.com/omniscidb/omnisci/wiki/OmniSciDB-Partners) |
+| [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/omnisci/omniscidb/wiki/Contributing) | [Partners](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners) |
 | :--: | :--: | :--: | :--: |
 | Ask questions, join discussion groups | Meetups, conferences, usergroups and more | Start contributing to this open source project | Learn more about our partnerships with companies like AWS, Azure or Google Cloud.|
 ***
