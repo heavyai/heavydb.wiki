@@ -1,9 +1,9 @@
 # Quickstart
 
-- Install the dependencies mentioned in the [Dependencies](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Dependencies) page.
+- Install the dependencies mentioned in the [Dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies) page.
 - [Download and Install](#DownloadsandInstallationInstructions) the package.
 - Read up about [Usage and Configuration](#building)
-- Initialize servers [using a wrapper](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
+- Initialize servers [using a wrapper](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/omniscidb/omnisci/wiki/OmniSciDB-Documentation/_edit#starting-manually)
 - [Load sample data.](#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
 - Perform a Sample Query
 
@@ -47,13 +47,13 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 * [Installing OmniSci GPU Open Source for CentOS With a Tarball
 ](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
 
-Learn more by visiting the [Setup](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Documentation/_edit#downloads-and-installation-instructions) page.
+Learn more by visiting the [Setup](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#downloads-and-installation-instructions) page.
 
 # Building
 
-If this is your first time building OmniSciDB, check out the [Quickstart](#quickstart) above or visit the [Setup](https://github.com/omniscidb/omniscidb/wiki/Setup) page for a setup checklist and additional resources. Additionally, there is a curated list of [known issues & limitations](https://www.omnisci.com/docs/latest/7_known_issues.html) of this project.
+If this is your first time building OmniSciDB, check out the [Quickstart](#quickstart) above or visit the [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) page for a setup checklist and additional resources. Additionally, there is a curated list of [known issues & limitations](https://www.omnisci.com/docs/latest/7_known_issues.html) of this project.
 
-**Reminder: Before you begin building, install the appropriate [dependencies](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Dependencies).**
+**Reminder: Before you begin building, install the appropriate [dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies).**
 
 Once you have completed the installation guide listed in the [Downloads and Installation Instructions](#downloads-and-installation-instructions), you are ready to build.
 
@@ -205,10 +205,10 @@ COPY TO
 Access a table of available properties in the optional WITH clause and more detailed instructions on the [OmniSci documentation](https://www.omnisci.com/docs/latest/6_exporting_data.html).
 
 ## Adding Benchmarks
-In order to report performance of queries or data import, you can use [MapD Benchmark Script](https://github.com/omniscidb/omniscidb/tree/master/Benchmarks). These Python scripts leverage [pymapd](https://github.com/omnisci/pymapd) to query OmniSciDB.
+In order to report performance of queries or data import, you can use [MapD Benchmark Script](https://github.com/omnisci/omniscidb/tree/master/Benchmarks). These Python scripts leverage [pymapd](https://github.com/omnisci/pymapd) to query OmniSciDB.
 
 ## Adding Logger
-Learn more about how to add a logger to OmniSciDB by using instructions in [Logger.md](https://github.com/omniscidb/omniscidb/blob/master/docs/Logger.md).
+Learn more about how to add a logger to OmniSciDB by using instructions in [Logger.md](https://github.com/omniscidb/omnisci/blob/master/docs/Logger.md).
 
 # Code Style
 
@@ -239,11 +239,11 @@ Note: the `clang-tidy` target uses the `run-clang-tidy.py` script provided with 
 ## Java
 
 Overview:
-* [JDBC Overview](https://github.com/omniscidb/omniscidb/tree/master/java/omniscijdbc)
-* [Thrift](https://github.com/omniscidb/omniscidb/tree/master/java/thrift)
-* [Utility](https://github.com/omniscidb/omniscidb/tree/master/java/utility)
+* [JDBC Overview](https://github.com/omnisci/omniscidb/tree/master/java/omniscijdbc)
+* [Thrift](https://github.com/omniscidb/omnisci/tree/master/java/thrift)
+* [Utility](https://github.com/omniscidb/omnisci/tree/master/java/utility)
 
-For more resources, please visit the primary resources for [Java](https://github.com/omniscidb/omniscidb/tree/master/java).
+For more resources, please visit the primary resources for [Java](https://github.com/omnisci/omniscidb/tree/master/java).
 
 # APIS, Interfaces & Projects
 ## APIS & Interfaces
@@ -270,10 +270,10 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 
 # Contributing
 
-Developers are encouraged to contribute to this open source project. Check out the [Contributing page](https://github.com/omniscidb/omniscidb/wiki/Contributing) to learn more.
+Developers are encouraged to contribute to this open source project. Check out the [Contributing page](https://github.com/omnisci/omniscidb/wiki/Contributing) to learn more.
 
 # Need Help?
-If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home) or access additional resources on our [Community](https://github.com/omniscidb/omniscidb/wiki/Community-&-Resources) page.
+If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home) or access additional resources on our [Community](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources) page.
 
 # License
 
