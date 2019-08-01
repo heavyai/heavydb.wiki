@@ -1,7 +1,7 @@
 # Quickstart
 
 - Install the dependencies mentioned in the [Dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies) page.
-- [Download and Install](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#downloads-and-installation-instructions) the package.
+- [Download and Install](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation#downloads-and-installation-instructions) the package.
 - Read up about [Usage and Configuration](#building)
 - Initialize servers [using a wrapper](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/omniscidb/omnisci/wiki/OmniSciDB-Documentation/_edit#starting-manually)
 - [Load sample data.](#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
