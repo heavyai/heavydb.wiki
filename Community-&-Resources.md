@@ -52,7 +52,7 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 * [PyMapD](https://github.com/omnisci/pymapd) Python client for OmniSci GPU-accelerated SQL engine and analytics platform
 * [OmniSci.jl](https://github.com/omnisci/OmniSci.jl) Julia client for OmniSci GPU-accelerated SQL engine and analytics platform.
 
-Check out the [Documentation](https://github.com/omnisci/omniscidb/wiki/Documentation) page for a complete list of all [APIs, Interfaces and Projects](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation#apis-interfaces--projects).
+Check out the [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation) page for a complete list of all [APIs, Interfaces and Projects](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation#apis-interfaces--projects).
 
 # More Resources
 * How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
