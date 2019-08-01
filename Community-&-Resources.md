@@ -25,7 +25,7 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 * [5 Tips for Big Geospatial Analytics with MapD (OmniSciDB)](https://www.omnisci.com/blog/5-tips-for-big-geospatial-analytics)
 * [Seeing the World with Data: 3D LiDAR with MapD and Uber’s deck.gl](https://www.omnisci.com/blog/3d-lidar-with-mapd-and-ubers-deck-gl)
 
-[Check out more Tutorials & Demos](https://github.com/omniscidb/omniscidb/wiki/Tutorials-&-Demos)
+[Check out more Tutorials & Demos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos)
 
 ### Vega
 * [Vega Accumulator](https://www.omnisci.com/docs/latest/6_vegaAccumulatorExample.html#vega-accumulator-example)
