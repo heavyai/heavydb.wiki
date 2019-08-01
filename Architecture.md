@@ -6,7 +6,7 @@
 
 Omnisci provides a comprehensive platform for data analysis.
 
-* [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
+* [OmniSciDB](https://github.com//omnisci/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
 * [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering. This Open source project does not require a license, and does not include Rendering. 
 * [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization. This Open source project does not require a license, and does not include OmniSci Immerse.
 
@@ -32,4 +32,4 @@ OmniSciDB is designed to deliver:
 # Technical Limitations
 * Known issues and limitations of OmniSciDB an be found by visiting the [OmniSci website](https://www.omnisci.com/docs/latest/7_known_issues.html).
 
-For more information, please see the [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) for technical specifications and detail.
+For more information, please see the [Documentation](https://github.com//omnisci/omniscidb/wiki/OmniSciDB-Documentation) for technical specifications and detail.
