@@ -1,7 +1,7 @@
 ![OmniSci Community](https://higherlogicdownload.s3.amazonaws.com/OMNISCI/e0becb6e-0191-475a-a21a-16083f6bfd06/UploadedImages/theme/omnilogo1b.png)
 
 # Welcome to the OmniSci Community!
-| [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partners](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) |
+| [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/omniscidb/omniscidb/wiki/Contributing) | [Partners](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Partners) |
 | :--: | :--: | :--: | :--: |
 | Ask questions, join discussion groups | Meetups, conferences, usergroups and more | Start contributing to this open source project | Learn more about our partnerships with companies like AWS, Azure or Google Cloud.|
 ***
@@ -25,7 +25,7 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 * [5 Tips for Big Geospatial Analytics with MapD (OmniSciDB)](https://www.omnisci.com/blog/5-tips-for-big-geospatial-analytics)
 * [Seeing the World with Data: 3D LiDAR with MapD and Uber’s deck.gl](https://www.omnisci.com/blog/3d-lidar-with-mapd-and-ubers-deck-gl)
 
-[Check out more Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
+[Check out more Tutorials & Demos](https://github.com/omniscidb/omniscidb/wiki/Tutorials-&-Demos)
 
 ### Vega
 * [Vega Accumulator](https://www.omnisci.com/docs/latest/6_vegaAccumulatorExample.html#vega-accumulator-example)
@@ -52,7 +52,7 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 * [PyMapD](https://github.com/omnisci/pymapd) Python client for OmniSci GPU-accelerated SQL engine and analytics platform
 * [OmniSci.jl](https://github.com/omnisci/OmniSci.jl) Julia client for OmniSci GPU-accelerated SQL engine and analytics platform.
 
-Check out the [Documentation](https://github.com/snowcrash007/omniscidb/wiki/Documentation) page for a complete list of all [APIs, Interfaces and Projects](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#apis-interfaces--projects).
+Check out the [Documentation](https://github.com/omniscidb/omniscidb/wiki/Documentation) page for a complete list of all [APIs, Interfaces and Projects](https://github.com/omniscidb/omniscidb/wiki/OmniSciDB-Documentation#apis-interfaces--projects).
 
 # More Resources
 * How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
