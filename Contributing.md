@@ -10,7 +10,7 @@ Have questions? Post questions and get answers on the official [online forum and
 Check out [contribution wishlist](https://github.com/omnisci/omniscidb/contribute) with highlighted issues that would make great first contributions to this project. 
 
 ## Roadmap
-We also recommend visiting the [Roadmap](ROADMAP.md) to learn more about upcoming features or by checking out the [Issues](https://github.com/omnisci/omniscidb/issues) to see the latest updates or proposed content.
+We also recommend visiting the [Roadmap](https://github.com/omnisci/omniscidb/wiki/Roadmap) to learn more about upcoming features or by checking out the [Issues](https://github.com/omnisci/omniscidb/issues) to see the latest updates or proposed content.
 
 We encourage contributors to:
 - understand how your skill set and projects can fit into the roadmap
