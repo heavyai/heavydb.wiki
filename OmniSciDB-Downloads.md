@@ -1,11 +1,11 @@
-| [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)|  [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
+| [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation)|  [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) | [Partner Marketplaces](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos) |
 | -- | -- | --|--|
 | Developer Friendly Technical Documentation | Step-by-step getting started documentation | Learn more about partner marketplaces. | Important Links, community resources and updates |
 
 # Downloads and Installation Instructions
 
 ## Downloads
-Below you will find a complete list of resources an instructions on downloading and installing OmniSciDB. Additional information on set up can be found by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page.
+Below you will find a complete list of resources an instructions on downloading and installing OmniSciDB. Additional information on set up can be found by visiting the [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) page.
 
 ### Pre-built binaries for Linux for stable releases of the project:
 
@@ -30,11 +30,11 @@ Below you will find a complete list of resources an instructions on downloading 
 * [Installing OmniSci GPU Open Source for CentOS With a Tarball
 ](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
 
-Learn more by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#downloads-and-installation-instructions) page.
+Learn more by visiting the [Setup](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#downloads-and-installation-instructions) page.
 
 # Partner Marketplaces
-Easily find installation guides, videos, quickstarts and more important resources on how to set up OmniSciDB on public cloud providers such as [AWS](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#aws), [Google Cloud Platform](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#google-cloud-platform), [Azure](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#azure), [Docker](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#docker) and more on the [Partner](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) page.
+Easily find installation guides, videos, quickstarts and more important resources on how to set up OmniSciDB on public cloud providers such as [AWS](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#aws), [Google Cloud Platform](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#google-cloud-platform), [Azure](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#azure), [Docker](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#docker) and more on the [Partner](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners) page.
 
 # Tutorials & Demos
 
-Check out a complete list of tutorials and live interactive demos by visiting our [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) page.
+Check out a complete list of tutorials and live interactive demos by visiting our [Tutorials & Demos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos) page.
