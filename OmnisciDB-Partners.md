@@ -63,7 +63,7 @@ In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an ac
 
 **Boom!** On successful login, you see a list of sample dashboards loaded into your instance.
 
-For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Google Cloud Platform](https://www.omnisci.com/docs/latest/4_get_started_gcp.html) page.
+For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Google Cloud Platform](https://www.omnisci.com/docs/latest/4_get_started_gcp.html) page or the [Launching OmniSci on GCP Tutorial](https://community.omnisci.com/viewdocument/launching-omnisci-enterprise-on-gcp/).
 
 **Join the Discussion Group**
 
@@ -82,7 +82,7 @@ These are brief instructions that skip to specific tasks you must perform to dep
 * [Importing Your Own Data](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html#importing-your-own-data)
 * [Accessing Your OmniSci Instance Using SSH](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html#accessing-your-omnisci-instance-using-ssh)
 
-For the complete instructions and additional links, please visit the [Getting Started with OmniSci and AWS](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html) page.
+For the complete instructions and additional links, please visit the [Getting Started with OmniSci and AWS](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html) page or learn more with the [OmniSci-AWS Kinesis Tutorial](https://community.omnisci.com/viewdocument/omnisci-importing-data-from-kines).
 
 **Join the Discussion Group**
 
@@ -109,7 +109,7 @@ The Azure-specific configuration is complete.
 
 Next, follow [standard OmniSci installation instructions](https://www.omnisci.com/docs/latest/4_installation_recipes.html) for your Linux distribution and installation method.
 
-For the complete instructions with screenshots, please visit the [Getting Started with OmniSci and Azure](https://www.omnisci.com/docs/latest/4_get_started_azure.html) page.
+For the complete instructions with screenshots, please visit the [Getting Started with OmniSci and Azure](https://www.omnisci.com/docs/latest/4_get_started_azure.html) page or check out the [OmniSci-Azure Power BI Tutorial](https://community.omnisci.com/viewdocument/using-omnisci-as-data-source-for-po).
 
 **Join the Discussion Group**
 
