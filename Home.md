@@ -63,5 +63,5 @@ If you have questions and would like to connect with the maintainers of this ope
 # Copyright & License
 This project is licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
-The repository includes a number of third party packages provided under separate licenses. Details about these packages and their respective licenses is at [ThirdParty/licenses/index.md](ThirdParty/licenses/index.md).
+The repository includes a number of third party packages provided under separate licenses. Details about these packages and their respective licenses is at [ThirdParty/licenses/index.md](https://github.com/omnisci/omniscidb/tree/master/ThirdParty).
 
