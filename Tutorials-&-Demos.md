@@ -25,25 +25,25 @@ Check out more interactive demos using OmniSciDB by visiting the [OmniSci websit
 # Examples
 
 ## Sample Code
-Check out more code snippets, and code samples on the [Sample Code](https://github.com/snowcrash007/omniscidb/tree/master/SampleCode) page.
+Check out more code snippets, and code samples on the [Sample Code](https://github.com/omnisci/omniscidb/tree/master/SampleCode) page.
 
 Additonal Examples:
-* [MapDExample.py](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/MapDExample.py):sample: remove fix_recursive_structs.py (omnisci#348)
-* [MapDExample.java](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/MapDExample.java): clang-format: update to clang-format-8
-* [MapDExample.cs](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/MapDExample.cs):Change naming for default database and default super user
+* [MapDExample.py](https://github.com/omnisci/omniscidb/blob/master/SampleCode/MapDExample.py):sample: remove fix_recursive_structs.py (omnisci#348)
+* [MapDExample.java](https://github.com/omnisci/omniscidb/blob/master/SampleCode/MapDExample.java): clang-format: update to clang-format-8
+* [MapDExample.cs](https://github.com/omnisci/omniscidb/blob/master/SampleCode/MapDExample.cs):Change naming for default database and default super user
 
 ### Kafka
-* [kafka-clickthrough](https://github.com/omniscidb/omniscidb/tree/master/SampleCode/kafka-clickthrough):clang-format: update to clang-format-8
+* [kafka-clickthrough](https://github.com/omnisci/omniscidb/tree/master/SampleCode/kafka-clickthrough):clang-format: update to clang-format-8
 
 ### JDBC
-* [mapd_jdbc_example.py](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/mapd_jdbc_example.py): Change default ports to not conflict with Kafka
-* [mapd_jdbc.py](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/mapd_jdbc.py):sample: fix typo in JDBC connection string
-* [SampleJDBC.java](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/SampleJDBC.java):clang-format: update to clang-format-8
+* [mapd_jdbc_example.py](https://github.com/omnisci/omniscidb/blob/master/SampleCode/mapd_jdbc_example.py): Change default ports to not conflict with Kafka
+* [mapd_jdbc.py](https://github.com/omnisci/omniscidb/blob/master/SampleCode/mapd_jdbc.py):sample: fix typo in JDBC connection string
+* [SampleJDBC.java](https://github.com/omnisci/omniscidb/blob/master/SampleCode/SampleJDBC.java):clang-format: update to clang-format-8
 
 ### Stream Inserts
-* [README.txt](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/README.txt): add sample code for stream inserts to a table
-* [StreamInsert.cpp](https://github.com/omniscidb/omniscidb/blob/master/SampleCode/StreamInsert.cpp):MapD -> OmniSci in various logging and naming strings
-* [StreamInsertSimple.cpp](https://github.com/snowcrash007/omniscidb/blob/master/SampleCode/StreamInsertSimple.cpp):Change default ports to not conflict with Kafka
+* [README.txt](https://github.com/omnisci/omniscidb/blob/master/SampleCode/README.txt): add sample code for stream inserts to a table
+* [StreamInsert.cpp](https://github.com/omnisci/omniscidb/blob/master/SampleCode/StreamInsert.cpp):MapD -> OmniSci in various logging and naming strings
+* [StreamInsertSimple.cpp](https://github.com/omnisci/omniscidb/blob/master/SampleCode/StreamInsertSimple.cpp):Change default ports to not conflict with Kafka
 
 
 ## Vega
