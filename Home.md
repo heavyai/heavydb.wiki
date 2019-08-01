@@ -20,26 +20,26 @@ Additional information about the technical architecture can be found by visiting
 
 # Quickstart
 
-- Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies) page.
+- Install the dependencies mentioned in the [Dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies) page.
 - [Download and Install](#DownloadsandInstallationInstructions) the package.
 - Read up about [Usage and Configuration](#building)
-- Initialize servers [using a wrapper](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
+- Initialize servers [using a wrapper](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
 - [Load sample data.](#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
 - Perform a Sample Query
 
-For complete [download and installation instructions](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#downloads-and-installation-instructions), please visit the [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) page.
+For complete [download and installation instructions](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation#downloads-and-installation-instructions), please visit the [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation) page.
 ***
 # Navigating Around
-| [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview) | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) | [Community & Resources](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) |
+| [OmniSciDB](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Overview) | [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) | [Community & Resources](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources) |
 | :--: | :--: | :--: | :--: |
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important links, community resources and updates |
 ***
 
 # Downloads and Installation Instructions
 
-Developers can find a complete list of resources, installation instructions, videos and resources for installing OmniSciDB by visiting the [Downloads](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Downloads) page or [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation). 
+Developers can find a complete list of resources, installation instructions, videos and resources for installing OmniSciDB by visiting the [Downloads](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Downloads) page or [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation). 
 
-Additional information on set up can be found by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page.
+Additional information on set up can be found by visiting the [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) page.
 
 ### Pre-built binaries for Linux for stable releases of the project:
 
@@ -55,7 +55,7 @@ Additional information on set up can be found by visiting the [Setup](https://gi
 ***
 
 # Contributing
-Developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
+Developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/omnisci/omniscidb/wiki/Contributing) page to learn more. 
 
 ## Need Help?
 If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home)
