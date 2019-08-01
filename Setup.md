@@ -1,14 +1,14 @@
 # Quickstart
 
-- Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies) page.
+- Install the dependencies mentioned in the [Dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies) page.
 - [Download and Install](#DownloadsandInstallationInstructions) the package.
 - Read up about [Usage and Configuration](#building)
-- Initialize servers [using a wrapper](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
+- Initialize servers [using a wrapper](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
 - [Load sample data.](#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
 - Perform a Sample Query
 
 # Ready to Build?
-| [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
+| [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/omnisci/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos) |
 | :--: | :--: | :--: | :--: |
 | Developer Friendly Technical Documentation | Learn more about partner marketplaces. | Step-by-step getting started documentation | Important Links, community resources and updates |
 
@@ -38,7 +38,7 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 ](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
 
 # Partner Marketplaces
-Easily find installation guides, videos, quickstarts and more important resources on how to set up OmniSciDB on public cloud providers such as [AWS](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#aws), [Google Cloud Platform](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#google-cloud-platform), [Azure](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#azure), [Docker](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#docker) and more on the [Partner](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) page.
+Easily find installation guides, videos, quickstarts and more important resources on how to set up OmniSciDB on public cloud providers such as [AWS](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#aws), [Google Cloud Platform](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#google-cloud-platform), [Azure](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#azure), [Docker](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners#docker) and more on the [Partner](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners) page.
 
 # APIS, Interfaces & Projects
 ## APIS & Interfaces
@@ -62,4 +62,4 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 * [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
 * [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
 * [Doxygen-generated documentation](http://doxygen.omnisci.com/)
-* [Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) page
+* [Community](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources) page
