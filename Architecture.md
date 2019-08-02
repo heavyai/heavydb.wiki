@@ -6,7 +6,7 @@
 
 Omnisci provides a comprehensive platform for data analysis.
 
-* [OmniSciDB](https://github.com//omnisci/omniscidb/wiki/OmniSciDB-Overview): an open source SQL engine. This open source project does not require a license, and does not include OmniSci Immerse or Rendering. 
+* [OmniSciDB](https://github.com//omnisci/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine. This open-source project does not require a license, and does not include OmniSci Immerse or Rendering. 
 * [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering. This functionality is only available in the licensed product.
 * [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization. This functionality is only available in the licensed product.
 
