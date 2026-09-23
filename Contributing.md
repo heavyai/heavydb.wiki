@@ -1,16 +1,10 @@
-# Contributing to OmniSciDB
-OmniSciDB is maintained by the Developer Advocate Team at OmniSci and contributors, like you, to whom we are very grateful.
+# Contributing to HeavyDB
+HeavyDB is maintained by the Developer Advocate Team at NVIDIA and contributors, like you, to whom we are very grateful.
 
 # Getting In Touch
-Have questions? Post questions and get answers on the official [online forum and community](https://community.omnisci.com/home) or create an issue in the [repo](https://github.com/omnisci/omniscidb).
+Have questions? Post questions and get answers on the official [online forum and community](https://github.com/orgs/heavyai/discussions) or create an issue in the [repo](https://github.com/heavyai/heavydb/issues).
 
 # Making your first contribution? 
-
-## Contribution Wishlist
-Check out [contribution wishlist](https://github.com/omnisci/omniscidb/contribute) with highlighted issues that would make great first contributions to this project. 
-
-## Roadmap
-We also recommend visiting the [Roadmap](https://github.com/omnisci/omniscidb/wiki/Roadmap) to learn more about upcoming features or by checking out the [Issues](https://github.com/omnisci/omniscidb/issues) to see the latest updates or proposed content.
 
 We encourage contributors to:
 - understand how your skill set and projects can fit into the roadmap
@@ -19,18 +13,14 @@ We encourage contributors to:
 - build and explore unique data sets
 - join a community of developers and data lovers
 
-You can also learn more about additional open source projects OmniSci is working on by visiting the primary [OmniSci GitHub page.](https://github.com/omnisci)
-
 # Issues
 ## Creating an issue
-The project contains an issue template which should help guiding you through the process. If you have have additional questions, please post questions on the official [online forum and community](https://community.omnisci.com/home).
+The project contains an issue template which should help guiding you through the process. If you have have additional questions, please post questions on the official [online forum and community](https://github.com/orgs/heavyai/discussions).
 
 As a best practice, please consider logging an issue before beginning work on a pull request to allow for additional discussion with maintainers.
 
 ## Working on an issue
 See an issue you would like to start working on? Post your intention to work on the bug, feature or issue directly in the issue. This will help everyone save time and prevent doubling up on work.
-
-If you're on the hunt for great first contributions, we've collected all of the issues that would make great first contributions on our [contribution wishlist.](https://github.com/omnisci/omniscidb/contribute)
 
 
 ## Pull requests
@@ -55,6 +45,4 @@ Based on scheduling and resource availability, it is possible to experience some
 Contributed code should compile without generating warnings by recent compilers on most Linux distributions. Changes to the code should follow the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
 
 # Contributor License Agreement (CLA)
-In order to clarify the intellectual property license granted with Contributions from any person or entity, OmniSci must have a Contributor License Agreement ("CLA") on file that has been signed by each Contributor, indicating agreement to the [Contributor License Agreement](https://github.com/omnisci/omniscidb/blob/master/CLA.txt). 
-
-After making a pull request, a bot will notify you if a signed CLA is required and provide instructions for how to sign it. Please read the agreement carefully before signing and retain a copy for your records.
+Review and follow the [Contribution Guidelines](https://github.com/heavyai/heavydb/blob/master/CONTRIBUTING.md) 
