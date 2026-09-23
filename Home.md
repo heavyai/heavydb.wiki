@@ -27,20 +27,11 @@ Additional information about the technical architecture can be found by visiting
 - [Load sample data.](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
 - Perform a Sample Query
 
-
-***
-# Navigating Around
-| [OmniSciDB](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Overview) | [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) | [Community & Resources](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources) |
-| :--: | :--: | :--: | :--: |
-| Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important links, community resources and updates |
 ***
 
-# Downloads and Installation Instructions
+# Resources and Installation Instructions
 
-Developers can find a complete list of resources, installation instructions, videos and resources by visiting the [Documentation](https://docs.nvidia.com/heavyai). 
-
-Additional information on set up can be found by visiting the [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) page.
-
+Developers can find a complete list of resources, build and installation instructionsby visiting the [Documentation](https://docs.nvidia.com/heavyai). 
 
 ***
 
