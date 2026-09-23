@@ -1,5 +1,5 @@
 # HeavyDB
-HeavyAI, formerly OmniSciDB amd MapD Core, is an open source SQL-based, relational, columnar database engine powered by HeavyDB.  
+HeavyDB, formerly OmniSciDB amd MapD Core, is an open source SQL-based, relational, columnar database engine.  
 
 In this wiki you will find documentation, resources and updates for developers working with (or contributing to) the [HeavyDB project](https://github.com/heavyai/heavydb). 
 
