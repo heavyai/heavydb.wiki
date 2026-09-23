@@ -1,1 +1,1 @@
-| [OmniSciDB](https://github.com/omnisci/omniscidb) | [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/omnisci/omniscidb/wiki/Setup) |[Community & Resources](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources)| Copyright & 2018 [OmniSci, Inc.](https://www.omnisci.com/)
+| [HeavyDB](https://github.com/heavyai/heavydb) | [Documentation](https://docs.nvidia.com/heavyai) | [Discussion Forum](https://github.com/orgs/heavyai/discussions)| Copyright & 2025 [NVIDIA](https://www.nvidia.com/)
