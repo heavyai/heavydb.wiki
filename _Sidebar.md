@@ -2,25 +2,18 @@
 
 ## Introduction
 
-* [OmniSciDB Overview](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Overview)
-* [Architecture](https://github.com/omnisci/omniscidb/wiki/Architecture)
+* [HeavyAI Overview](https://docs.nvidia.com/heavyai/overview)
+
 
 ## Building
-* [Downloads](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Downloads)
-* [Setup](https://github.com/omnisci/omniscidb/wiki/Setup)
-* [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation)
-* [Dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies)
-* [Known Issues & Limitations](https://www.omnisci.com/docs/latest/7_known_issues.html)
-* [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
-* [Partners](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners)
+* [Building](https://docs.nvidia.com/heavyai/installation-and-configuration/installation/build-from-source)
+* [Configurations](https://docs.nvidia.com/heavyai/installation-and-configuration/config-parameters)
+* [Documentation](https://docs.nvidia.com/heavyai)
+* [Release Notes](https://docs.nvidia.com/heavyai/release-notes)
 
 ## Community 
-* [Community Resources](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources)
-* [Community Forum](https://community.omnisci.com/home)
-* [Tutorials & Demos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos)
-* [Videos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos#videos)
+* [Discussions Forum](https://github.com/orgs/heavyai/discussions)
 
 ### Contributing
-* [Contributing](https://github.com/omnisci/omniscidb/wiki/Contributing)
-* [Contribution Wishlist](https://github.com/omnisci/omniscidb/contribute)
-* [Roadmap](https://github.com/omnisci/omniscidb/wiki/Roadmap)
+* [Contributing](https://github.com/heavyai/heavydb/blob/master/CONTRIBUTING.md)
+* [Contribution Wishlist](https://github.com/heavyai/heavydb/issues)
